@@ -73,7 +73,7 @@ Despite low R², the models provide **practical baseline latency estimates** (e.
 ## 🚀 How to Run
 
 1. Place `network_latency.csv` in the same folder as the notebook.
-2. Open `37th_topic_(1).ipynb` in Google Colab / Jupyter.
+2. Open `network_latency_prediction.ipynb` ... in Google Colab / Jupyter.
 3. Run cells sequentially (the notebook is self-contained).
 4. Final model is in the last section: **Feature-Selected Random Forest Pipeline**.
 
